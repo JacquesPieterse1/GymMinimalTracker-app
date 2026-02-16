@@ -29,9 +29,30 @@
 		4ECF64EC2F435042007E5DDD /* GymMinimalTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GymMinimalTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4ECF651A2F4358C2007E5DDD /* Exceptions for "GymMinimalTracker" folder in "GymMinimalTracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TestsWorkoutParserTests.swift,
+			);
+			target = 4ECF64D42F435040007E5DDD /* GymMinimalTracker */;
+		};
+		4ECF651B2F4358C2007E5DDD /* Exceptions for "GymMinimalTracker" folder in "GymMinimalTrackerTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TestsWorkoutParserTests.swift,
+			);
+			target = 4ECF64E12F435042007E5DDD /* GymMinimalTrackerTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4ECF64D72F435040007E5DDD /* GymMinimalTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4ECF651A2F4358C2007E5DDD /* Exceptions for "GymMinimalTracker" folder in "GymMinimalTracker" target */,
+				4ECF651B2F4358C2007E5DDD /* Exceptions for "GymMinimalTracker" folder in "GymMinimalTrackerTests" target */,
+			);
 			path = GymMinimalTracker;
 			sourceTree = "<group>";
 		};
